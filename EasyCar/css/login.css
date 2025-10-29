@@ -1,0 +1,53 @@
+:root{
+  --ec-green: #198754;
+  --ec-bg: #0f172a; /* slate-900 */
+}
+
+/* Fondo premium sutil */
+.bg-gradient{
+  background: radial-gradient(1200px 600px at 20% -10%, rgba(25,135,84,.15), transparent 60%),
+              radial-gradient(900px 500px at 100% 20%, rgba(25,135,84,.10), transparent 50%),
+              #0b1220;
+}
+
+/* Tarjeta del login */
+.login-card{
+  width: 100%;
+  max-width: 460px;
+  border-radius: 18px;
+  background: #ffffff;
+}
+
+.brand-badge{
+  width: 56px;
+  height: 56px;
+  line-height: 56px;
+  font-size: 28px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(25,135,84,.12);
+  color: var(--ec-green);
+}
+
+.form-control{
+  border-radius: 12px;
+}
+
+.btn{
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(25,135,84,.25);
+}
+
+.btn:disabled{
+  opacity: .85;
+}
+
+/* Mensajes */
+#msg{
+  min-height: 22px;
+}
+
+#msg.ok{ color: #198754; }
+#msg.err{ color: #dc3545; }

@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Catálogo | EasyCar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="../css/estilos.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" href="../index.html">EasyCar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center" id="navUserArea">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="catalogo.html">Catálogo</a></li>
+        <li class="nav-item"><a class="nav-link disabled" tabindex="-1" aria-disabled="true">Reservas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contáctanos</a></li>
+
+        <li class="nav-item ms-lg-3"><a class="btn btn-outline-light btn-sm" href="login.html">Iniciar sesión</a></li>
+        <li class="nav-item ms-2"><a class="btn btn-success btn-sm" href="registrarse.html">Registrarse</a></li>
+      </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Título -->
+  <div class="container text-center mt-5 pt-4">
+    <h2 class="fw-bold text-success mb-4">Catálogo de Vehículos Premium 🚘</h2>
+    <p class="text-muted">Explora nuestra flota de autos de lujo y elige tu favorito.</p>
+  </div>
+
+  <!-- Contenedor de vehículos -->
+  <div class="container mt-4 mb-5">
+    <div id="vehiculosContainer" class="row g-4 justify-content-center"></div>
+  </div>
+
+  <footer class="text-center text-muted py-4 border-top bg-dark text-light">
+    <p class="mb-0">© 2025 EasyCar - Renta de autos de lujo en Ecuador</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="../controllers/controller.js"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="../controllers/controller.js"></script>
+  <script src="../js/auth.js"></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Script que lista los vehículos -->
+  <script type="module" src="../js/ListarVehiculos.js"></script>
+  
+  <!-- Script de autenticación -->
+  <script src="../js/auth.js"></script>
+
+  <!-- Mensaje de éxito después de agregar vehículo -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("ok") === "1") {
+        const alert = document.createElement("div");
+        alert.className = "alert alert-success text-center mt-3";
+        alert.textContent = "✅ Vehículo agregado con éxito.";
+        document.querySelector("h2").after(alert);
+        setTimeout(() => alert.remove(), 4000);
+      }
+    });
+  </script>
+</body>
+</html>
+
+</body>
+</html>

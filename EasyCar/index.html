@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EasyCar | Renta de Autos</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+
+<body>
+  <!-- 🧭 Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" href="#">EasyCar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+       <ul class="navbar-nav ms-auto align-items-lg-center" id="navUserArea">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="views/catalogo.html">Catálogo</a></li>
+        <li class="nav-item"><a class="nav-link disabled" tabindex="-1" aria-disabled="true">Reservas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contáctanos</a></li>
+
+        <!-- Estos dos los gestionaremos por JS (se ocultan si ya está logueado) -->
+        <li class="nav-item ms-lg-3"><a class="btn btn-outline-light btn-sm" href="views/login.html">Iniciar sesión</a></li>
+        <li class="nav-item ms-2"><a class="btn btn-success btn-sm" href="views/registrarse.html">Registrarse</a></li>
+      </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🏎️ Carrusel -->
+  <section id="hero" class="mt-5 pt-4">
+    <div id="carouselEasyCar" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded shadow-lg">
+        <div class="carousel-item active">
+          <img src="https://res.cloudinary.com/deevg178c/image/upload/v1761503509/R_1_klthus.jpg" class="d-block w-100" alt="Vehículo 1">
+        </div>
+        <div class="carousel-item">
+          <img src="https://res.cloudinary.com/deevg178c/image/upload/v1761503509/R_opwgwc.jpg" class="d-block w-100" alt="Vehículo 2">
+        </div>
+        <div class="carousel-item">
+          <img src="https://res.cloudinary.com/deevg178c/image/upload/v1761503509/seattle-washington-usa-march-31-260nw-2284495465_b31mmj.webp" class="d-block w-100" alt="Vehículo 3">
+        </div>
+        <div class="carousel-item">
+          <img src="https://res.cloudinary.com/deevg178c/image/upload/v1761503508/luxuries-car-on-road-wallpaper-600nw-2494198445_crc4mw.webp" class="d-block w-100" alt="Vehículo 4">
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselEasyCar" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselEasyCar" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- 🛡️ Sección “¿Por qué elegirnos?” -->
+  <section id="seguridad" class="py-5 bg-light text-center">
+    <div class="container">
+      <h2 class="fw-bold text-success mb-4">¿Por qué elegir EasyCar?</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card shadow-sm border-0 p-3">
+            <div class="card-body">
+              <i class="bi bi-shield-lock fs-1 text-success"></i>
+              <h5 class="mt-3">Seguridad Garantizada</h5>
+              <p>Todos nuestros vehículos cuentan con seguro y mantenimiento al día.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm border-0 p-3">
+            <div class="card-body">
+              <i class="bi bi-speedometer2 fs-1 text-success"></i>
+              <h5 class="mt-3">Rápido y Confiable</h5>
+              <p>Reserva tu auto en segundos y retíralo en nuestras agencias autorizadas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm border-0 p-3">
+            <div class="card-body">
+              <i class="bi bi-award fs-1 text-success"></i>
+              <h5 class="mt-3">Calidad Premium</h5>
+              <p>Flota de autos nuevos y de lujo para una experiencia única de conducción.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📞 Footer -->
+  <footer class="text-center text-muted py-4 border-top bg-dark text-light">
+    <p class="mb-0">© 2025 EasyCar - Renta de autos de lujo en Ecuador</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
